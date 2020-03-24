@@ -1,3 +1,3 @@
 ### ESPH by wwns
 
-[Releases](https://github.com/RavenSystem/esph-devices)
+[SC](https://github.com/wwns/esph-devices)
