@@ -3,7 +3,7 @@
 **ESPH**<br>
 [Installation](Installation)<br>
 [Templates](ESPH)<br>
-[Jonson configurator]()<br>
+[Json Configurator](glumb)<br>
 [Setup Mode](Setup-Mode)<br>
 
 **Other**<br>
