@@ -1,6 +1,5 @@
 
-
-### [GUI image]()
+<img src="https://github.com/wwns/file/blob/master/373AABAA-F69D-420B-80D8-2956837E486A.png" alt="GUI ESPH OTA" width="320"/>
 
 1. When not see yours network, push the button "⟲ WiFi Networks", refresh you  listing of networks.
 2. When yours WI-FI SSID is hidden, push the button 'Enter SSID manually'.
