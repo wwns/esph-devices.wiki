@@ -1,6 +1,6 @@
 [Home](Home)
 
-**ESPH & ESPH OTA**<br>
+**ESPH & OTA**<br>
 [Instalation](instalation)<br>
 [Configuration](configuration)<br>
 [Templates](ESPH)<br>
