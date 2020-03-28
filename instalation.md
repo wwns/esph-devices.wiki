@@ -34,11 +34,11 @@
 
 2.  `esptool.py -p /dev/xx.XX_XXX read_flash 0x00000 0x100000 image.bin | --read flash size 1M`
 
-2.a.`esptool.py -p /dev/xx.XX_XXX read_flash 0x00000 0x400000 image.bin | --read flash size 4M`
+3.  `esptool.py -p /dev/xx.XX_XXX read_flash 0x00000 0x400000 image.bin | --read flash size 4M`
 
-3.  `esptool.py -p /dev/xx.XX_XXX erase_flash | --erase flash`
+4.  `esptool.py -p /dev/xx.XX_XXX erase_flash | --erase flash`
 
-4.  `esptool.py -p /dev/xx.XX_XXX write_flash -fs 1MB -fm dout -ff 40m 0x0 rboot.bin 0x1000 blank_config.bin 0x2000 esphboot.bin | --write flash ESPH_OTA`
+5.  `esptool.py -p /dev/xx.XX_XXX write_flash -fs 1MB -fm dout -ff 40m 0x0 rboot.bin 0x1000 blank_config.bin 0x2000 esphboot.bin | --write flash ESPH_OTA`
 
-5.  `esptool.py -p /dev/xx.XX_XXX write_flash -fs 1MB -fm dout -ff 40m 0x0 rboot.bin 0x1000 blank_config.bin 0x2000 main.bin | --write flash ESPH`
+6.  `esptool.py -p /dev/xx.XX_XXX write_flash -fs 1MB -fm dout -ff 40m 0x0 rboot.bin 0x1000 blank_config.bin 0x2000 main.bin | --write flash ESPH`
 
