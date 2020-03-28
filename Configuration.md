@@ -8,6 +8,10 @@
 * **c:enter Save.**
 
 
+[QR CODE OLD] <img src="https://github.com/wwns/file/blob/master/qrcodewwnsold.png"  width="160"/>
+
+
+[QR CODE NEW] <img src="https://github.com/wwns/file/blob/master/qrcodewwns.png" width="160"/>
 
 #### Setup Mode
 If you press the physical button, or in the application 8 times.
