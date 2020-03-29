@@ -16,7 +16,7 @@
 
 [Esptool Installation](https://github.com/espressif/esptool)   
 
-[[First steps macos users:]] 
+### **First steps macos users:**
 
 **Open terminal:**
 
