@@ -1,5 +1,5 @@
 
-<img src="https://github.com/wwns/file/blob/master/373AABAA-F69D-420B-80D8-2956837E486A.png" alt="GUI ESPH OTA" width="320" height="580"/>
+<img src="https://github.com/wwns/file/blob/master/373AABAA-F69D-420B-80D8-2956837E486A.png" alt="GUI ESPH OTA" width="320" height="600"/>
 
 > `Setup mode`
 
