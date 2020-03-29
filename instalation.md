@@ -16,29 +16,27 @@
 
 [Esptool Installation](https://github.com/espressif/esptool)   
 
-### First steps macos users:
+[[First steps macos users:]] |
+------------------------------|
+Open terminal: |
+`ls /dev/cu.* | --we check, USB to serial.` |
+`user@MacBook-Pro-user ~ % ls /dev/cu.* ` |
 
-`ls /dev/cu.* | --we check, USB to serial.`
 
-`user@MacBook-Pro-user ~ % ls /dev/cu.* `
+Example result: |
+|-----------------|
+`/dev/cu.Bluetooth-Incoming-Port  /dev/cu.SLAB_USBtoUART /dev/cu.usbserial-0001` |
+`replace  xx.XX_XXX >> cu.SLAB_USBtoUART ` |
 
-**Example result:**
 
-`/dev/cu.Bluetooth-Incoming-Port  /dev/cu.SLAB_USBtoUART	 /dev/cu.usbserial-0001  `
+Reading, erasing and writing: | 
+----------------------------------- |
+`esptool.py -p /dev/xx.XX_XXX flash_id - flash size` |
+`esptool.py -p /dev/xx.XX_XXX read_flash 0x00000 0x100000 image.bin -read flash size 1M` |
+`esptool.py -p /dev/xx.XX_XXX read_flash 0x00000 0x400000 image.bin -read flash size 4M` |
+`esptool.py -p /dev/xx.XX_XXX erase_flash -erase flash`
+`esptool.py -p /dev/xx.XX_XXX write_flash -fs 1MB -fm dout -ff 40m 0x0 rboot.bin 0x1000 blank_config.bin 0x2000 esphboot.bin -write flash ESPH_OTA` |
+`esptool.py -p /dev/xx.XX_XXX write_flash -fs 1MB -fm dout -ff 40m 0x0 rboot.bin 0x1000 blank_config.bin 0x2000 main.bin -write flash ESPH` |
 
-`replace  xx.XX_XXX >> cu.SLAB_USBtoUART `
-
-**Reading, erasing and writing:**
-
-1.  `esptool.py -p /dev/xx.XX_XXX flash_id | --flash size`
-
-2.  `esptool.py -p /dev/xx.XX_XXX read_flash 0x00000 0x100000 image.bin | --read flash size 1M`
-
-3.  `esptool.py -p /dev/xx.XX_XXX read_flash 0x00000 0x400000 image.bin | --read flash size 4M`
-
-4.  `esptool.py -p /dev/xx.XX_XXX erase_flash | --erase flash`
-
-5.  `esptool.py -p /dev/xx.XX_XXX write_flash -fs 1MB -fm dout -ff 40m 0x0 rboot.bin 0x1000 blank_config.bin 0x2000 esphboot.bin | --write flash ESPH_OTA`
-
-6.  `esptool.py -p /dev/xx.XX_XXX write_flash -fs 1MB -fm dout -ff 40m 0x0 rboot.bin 0x1000 blank_config.bin 0x2000 main.bin | --write flash ESPH`
+***
 
