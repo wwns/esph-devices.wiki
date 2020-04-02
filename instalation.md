@@ -1,14 +1,14 @@
 ##  OTA 
 ### Needed files.
 
-1. [![Latest](https://img.shields.io/github/v/tag/wwns/esph_ota?color=blue&label=last+release)](https://github.com/wwns/esph_ota/releases)
+1. [![Latest](https://img.shields.io/github/v/tag/wwns/esph_ota?color=red&label=last+release)](https://github.com/wwns/esph_ota/releases/download/1.0.1/esphboot.bin)
 2. [blank_config.bin](https://github.com/wwns/file/raw/master/file%20to%20flash/blank_config.bin)
 3. [rboot.bin](https://github.com/wwns/file/raw/master/file%20to%20flash/rboot.bin)
 
 ## Without OTA
 ### Needed files.
 
-1. [![Latest](https://img.shields.io/github/v/tag/wwns/esph?color=blue&label=last+release)](https://github.com/wwns/esph/releases)
+1. [![Release](https://img.shields.io/github/v/tag/wwns/esph?color=blue&label=release)](https://github.com/wwns/esph/releases/download/0.0.3/main.bin)
 2. [blank_config.bin](https://github.com/wwns/file/raw/master/file%20to%20flash/blank_config.bin)
 3. [rboot.bin](https://github.com/wwns/file/raw/master/file%20to%20flash/rboot.bin)
  
