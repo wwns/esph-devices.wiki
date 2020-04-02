@@ -8,6 +8,6 @@ depicted in the pictures work well with macos
 
 
 
-<img src="https://github.com/wwns/file/blob/master/IMG_0144.jpeg" alt="GUI ESPH OTA" width="480" height="460"/> |
+<img src="https://github.com/wwns/file/blob/master/IMG_0144.jpeg" alt="GUI ESPH OTA" width="480" height="430"/> |
 --- |
 
