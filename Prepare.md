@@ -8,7 +8,7 @@
 
 **After installation, restart your computer very important!**
 
-<img src="https://github.com/wwns/file/blob/master/IMG_0143.jpeg" alt="GUI ESPH OTA" width="480" height="300"/> | <img src="https://github.com/wwns/file/blob/master/IMG_0145.jpeg" alt="GUI ESPH OTA" width="480" height="300"/> 
+<img src="https://github.com/wwns/file/blob/master/IMG_0143.jpeg" alt="GUI ESPH OTA" width="480" height="280"/> | <img src="https://github.com/wwns/file/blob/master/IMG_0145.jpeg" alt="GUI ESPH OTA" width="480" height="280"/> 
 --- | ---------
 
 
