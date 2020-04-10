@@ -56,7 +56,7 @@ press enter.
 
 6.  esptool.py -p /dev/xx.XX_XXX write_flash -fs 1MB -fm dout -ff 40m 0x0 rboot.bin 0x1000 blank_config.bin 0x2000 main.bin -write flash ESPH
 ```
-**After finish flash**
+**After finish flash:**
 
 ```
 When flash finished reconnect devices, unplug usb cable and plug back, to usb sock.
