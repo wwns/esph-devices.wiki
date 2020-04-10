@@ -65,7 +65,7 @@ The log will be saved to the ESPH folder.
 ```
 **Type command:**
 ```
-Screen - L /dev/cu.usbserial-AC020ZL6 115200
+Screen - L /dev/xx.XX_XXX 115200
 ```
 ***
 
