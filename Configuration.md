@@ -27,7 +27,7 @@ If you press and hold the physical button, the led will start blink.
 In the application you press 8 times.
 The ESP module will enter configuration mode.
 ```
-
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/p28R9meur3k/0.jpg)](https://youtu.be/p28R9meur3k)
 
 
 
