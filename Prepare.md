@@ -8,7 +8,8 @@
 
 **After installation, restart your computer very important!**
 
-<img src="https://github.com/wwns/file/blob/master/IMG_0143.jpeg" alt="GUI ESPH OTA" width="300" height="283"/> | <img src="https://github.com/wwns/file/blob/master/IMG_0145.jpeg" alt="GUI ESPH OTA" width="300" height="283"/> 
---- | ---------
+**Connection diagram:**
+![Connection diagram](https://github.com/wwns/file/raw/master/espuart.png)
+--- |
 
 
