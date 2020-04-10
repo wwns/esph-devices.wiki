@@ -18,7 +18,7 @@
 
 ### **First steps macos users:**
 ```
-Create a folder on the desktop eg: **esph** move files to it.
+Create a folder on the desktop eg: ESPH move files to it.
 (**esphboot.bin, blank_config.bin,rboot.bin**)
 ```
 **Open terminal:**
@@ -61,7 +61,7 @@ press enter.
 ```
 When flash finished reconnect devices, unplug usb cable and plug back, to usb sock.
 Device will be ready to read log.
-The log will be saved to the **esph** folder.
+The log will be saved to the ESPH folder.
 ```
 **Type command:**
 ```
