@@ -56,13 +56,14 @@ press enter.
 
 6.  esptool.py -p /dev/xx.XX_XXX write_flash -fs 1MB -fm dout -ff 40m 0x0 rboot.bin 0x1000 blank_config.bin 0x2000 main.bin -write flash ESPH
 ```
-**After finish flash **
+**After finish flash**
+
 ```
 When flash finished reconnect devices, unplug usb cable and plug back, to usb sock.
 Device will be ready to read log.
 The log will be saved to the **esph** folder.
 ```
-**type command:**
+**Type command:**
 ```
 Screen - L /dev/cu.usbserial-AC020ZL6 115200
 ```
