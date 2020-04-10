@@ -13,8 +13,8 @@ c:enter Save.
 **You have a choice:**
 
 ```
-1. Connect to the network by the name sid.
-2. Or after mac address in case we have a network booster and we want to connect to a specific device.
+1. Connect to the network by the name "SSID".
+2. Or "BSSID" using mac address, we have a network amplifier and want to connect to a specific device.
 ```
 
 ### QR CODE:
