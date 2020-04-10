@@ -10,6 +10,13 @@ b:enter PASSWORD.
 c:enter Save.
 ```
 
+**You have a choice:**
+
+```
+1. Connect to the network by the name sid.
+2. Or after mac address in case we have a network booster and we want to connect to a specific device.
+```
+
 ### QR CODE:
 <img src="https://github.com/wwns/file/blob/master/qrcodewwns.png" width="160"/>
 
