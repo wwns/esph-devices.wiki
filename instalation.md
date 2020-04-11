@@ -19,7 +19,7 @@
 ### **First steps macos users:**
 ```
 Create a folder on the desktop eg: ESPH move files to it.
-(**esphboot.bin, blank_config.bin,rboot.bin**)
+(esphboot.bin, blank_config.bin,rboot.bin)
 ```
 **Open terminal:**
 ```
