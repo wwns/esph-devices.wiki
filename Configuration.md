@@ -40,11 +40,15 @@ c:enter Save.
 ```
 ****
 
+### Pairing via a QR code:
+
 <img src="https://github.com/wwns/file/blob/master/5.png" alt="GUI ESPH OTA" width="370" height="486"/>
 
 ### QR CODE:
 
 <img src="https://github.com/wwns/file/blob/master/qrcodewwns.png" width="160"/>
+
+****
 
 ### Configuration mode:
 
