@@ -38,6 +38,8 @@ In the application you press 8 times device button, led will start blink.
 ```
 **The ESP module will enter configuration mode.**
 
+<img src="https://github.com/wwns/file/blob/master/2.png" alt="GUI ESPH OTA" width="370" height="523"/>
+
 | [<img src="https://img.youtube.com/vi/p28R9meur3k/0.jpg" alt="Configuration mode" width="720" height="460"/>](https://youtu.be/p28R9meur3k)
 ------------------------------------------------------ |
 
