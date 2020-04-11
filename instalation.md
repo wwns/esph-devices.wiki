@@ -23,7 +23,7 @@ Create a folder on the desktop eg: ESPH move files to it.
 ```
 **Open terminal:**
 ```
-Type: cd press spaces, and move the esph folder to the terminal window.
+Type: " cd "  press spaces, and move the esph folder to the terminal window.
 press enter.
 ```
 
