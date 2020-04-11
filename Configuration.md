@@ -10,6 +10,8 @@ copy and paste in the JSON Config field.
 ```
 **[ESPH JSON Configurator GUI.](https://wwns.github.io/esph-configurator/)**
 ****
+**[Templates](https://github.com/wwns/esph-devices/wiki/Templates)**
+
 ```
 1. When not see yours network, push the button "⟲ WiFi Networks", refresh you  listing of networks.
 2. When yours WI-FI SSID is hidden, push the button 'Enter SSID manually'.
