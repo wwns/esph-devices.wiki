@@ -8,9 +8,9 @@ ESPH configuration: paste the configuration string into the JSON config field:
 I You can use the ESPH JSON Configurator GUI. tool to create a configuration string and then 
 copy and paste in the JSON Config field.
 ```
-**[ESPH JSON Configurator GUI.](https://wwns.github.io/esph-configurator/)**
+**[ESPH JSON Configurator GUI.](https://wwns.github.io/esph-configurator/)** **or** **[Templates](https://github.com/wwns/esph-devices/wiki/Templates)**
 ****
-**[Templates](https://github.com/wwns/esph-devices/wiki/Templates)**
+
 
 ```
 1. When not see yours network, push the button "⟲ WiFi Networks", refresh you  listing of networks.
