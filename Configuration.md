@@ -3,7 +3,7 @@
 Open the network settings on the apple device.
 Find the SSID that starts with ESPH-XXXXXX and connect.
 ```
-<img src="https://github.com/wwns/file/blob/master/4.png" alt="GUI ESPH OTA" width="370" height="545"/>
+<img src="https://github.com/wwns/file/blob/master/4.png" alt="GUI ESPH OTA" width="370" height=""/>
 
 ****
 
@@ -17,7 +17,7 @@ copy and paste in the JSON Config field.
 
 **[ESPH JSON Configurator GUI.](https://wwns.github.io/esph-configurator/)** **or** **[Templates](https://github.com/wwns/esph-devices/wiki/Templates)**
 
-<img src="https://github.com/wwns/file/blob/master/1.png" alt="GUI ESPH OTA" width="370" height="472"/>
+<img src="https://github.com/wwns/file/blob/master/1.png" alt="GUI ESPH OTA" width="370" height=""/>
 
 ****
 ### Connection to a hidden network:
@@ -30,7 +30,7 @@ b:enter PASSWORD.
 c:enter Save.
 ```
 
-<img src="https://github.com/wwns/file/blob/master/3.png" alt="GUI ESPH OTA" width="370" height="587"/>
+<img src="https://github.com/wwns/file/blob/master/3.png" alt="GUI ESPH OTA" width="370" height=""/>
 
 
 **You have a choice:**
@@ -42,7 +42,7 @@ c:enter Save.
 
 ### Pairing via a QR code:
 
-<img src="https://github.com/wwns/file/blob/master/5.png" alt="GUI ESPH OTA" width="370" height="486"/>
+<img src="https://github.com/wwns/file/blob/master/5.png" alt="GUI ESPH OTA" width="370" height=""/>
 
 ### QR CODE:
 
@@ -58,9 +58,9 @@ In the application you press 8 times device button, led will start blink.
 ```
 **The ESP module will enter configuration mode.**
 
-<img src="https://github.com/wwns/file/blob/master/2.png" alt="GUI ESPH OTA" width="370" height="523"/>
+<img src="https://github.com/wwns/file/blob/master/2.png" alt="GUI ESPH OTA" width="370" height=""/>
 
-| [<img src="https://img.youtube.com/vi/p28R9meur3k/0.jpg" alt="Configuration mode" width="720" height="460"/>](https://youtu.be/p28R9meur3k)
+| [<img src="https://img.youtube.com/vi/p28R9meur3k/0.jpg" alt="Configuration mode" width="720" height=""/>](https://youtu.be/p28R9meur3k)
 ------------------------------------------------------ |
 
 
