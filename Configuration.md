@@ -1,17 +1,26 @@
-<img src="https://github.com/wwns/file/blob/master/1.png" alt="GUI ESPH OTA" width="370" height="472"/>
-****
-<img src="https://github.com/wwns/file/blob/master/1.png" alt="GUI ESPH OTA" width="370" height="472"/>
+### Find the ESPH network:
+```
+Open the network settings on the apple device.
+Find the SSID that starts with ESPH-XXXXXX and connect.
+```
+<img src="https://github.com/wwns/file/blob/master/4.png" alt="GUI ESPH OTA" width="370" height="545"/>
 
-**Setup mode:**
+****
+
+### Setup mode:
 
 ```
 ESPH configuration: paste the configuration string into the JSON config field:
 I You can use the ESPH JSON Configurator GUI. tool to create a configuration string and then 
 copy and paste in the JSON Config field.
 ```
-**[ESPH JSON Configurator GUI.](https://wwns.github.io/esph-configurator/)** **or** **[Templates](https://github.com/wwns/esph-devices/wiki/Templates)**
-****
 
+**[ESPH JSON Configurator GUI.](https://wwns.github.io/esph-configurator/)** **or** **[Templates](https://github.com/wwns/esph-devices/wiki/Templates)**
+
+<img src="https://github.com/wwns/file/blob/master/1.png" alt="GUI ESPH OTA" width="370" height="472"/>
+
+****
+### Connection to a hidden network:
 
 ```
 1. When not see yours network, push the button "⟲ WiFi Networks", refresh you  listing of networks.
@@ -21,14 +30,20 @@ b:enter PASSWORD.
 c:enter Save.
 ```
 
-**You have a choice:**
+<img src="https://github.com/wwns/file/blob/master/3.png" alt="GUI ESPH OTA" width="370" height="587"/>
 
+
+**You have a choice:**
 ```
 1. Connect to the network by the name "SSID".
 2. Or "BSSID" using mac address, we have a network amplifier and want to connect to a specific device.
 ```
+****
+
+<img src="https://github.com/wwns/file/blob/master/5.png" alt="GUI ESPH OTA" width="370" height="486"/>
 
 ### QR CODE:
+
 <img src="https://github.com/wwns/file/blob/master/qrcodewwns.png" width="160"/>
 
 ### Configuration mode:
