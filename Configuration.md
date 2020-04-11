@@ -2,6 +2,14 @@
 <img src="https://github.com/wwns/file/blob/master/1.png" alt="GUI ESPH OTA" width="370" height="472"/>
 
 **Setup mode:**
+
+```
+ESPH configuration: paste the configuration string into the JSON config field:
+I You can use the ESPH JSON Configurator GUI. tool to create a configuration string and then 
+copy and paste in the JSON Config field.
+```
+**[ESPH JSON Configurator GUI.](https://wwns.github.io/esph-configurator/)**
+****
 ```
 1. When not see yours network, push the button "⟲ WiFi Networks", refresh you  listing of networks.
 2. When yours WI-FI SSID is hidden, push the button 'Enter SSID manually'.
