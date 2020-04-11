@@ -8,7 +8,7 @@
 [![Release](https://img.shields.io/github/v/tag/wwns/esph?style=for-the-badge&logo=appveyor?color=blue&label=release)](https://github.com/wwns/esph/releases/download/v0.0.5/main.bin)
 [![Release](https://img.shields.io/github/v/tag/wwns/esph-devices.svg?style=for-the-badge&logo=appveyor?sort=semver)](https://github.com/wwns/esph-devices/releases)
 [![GitHub download](https://img.shields.io/github/downloads/wwns/esph/total.svg?style=for-the-badge&logo=appveyor)](https://github.com/wwns/esph/releases/latest)
-[![License](https://img.shields.io/github/license/wwns/esph-devices.svg)](LICENSE)
+[![License](https://img.shields.io/github/license/wwns/esph-devices.svg)](https://github.com/wwns/esph-devices/blob/master/LICENSE)
 
 
 
