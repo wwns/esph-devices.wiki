@@ -1,7 +1,7 @@
 [Home](Home)
 
 **ESPH & OTA**<br>
-* [Prepare for:](Prepare)<br>
+* [Prepare](Prepare)<br>
 * [Instalation](instalation)<br>
 * [Configuring](configuration)<br>
 * [Templates](Templates)<br>
