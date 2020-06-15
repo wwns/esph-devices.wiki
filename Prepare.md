@@ -1,5 +1,5 @@
 
-## We need a uart, Usb to COM converter. Depicted in the pictures work well with macOS. 
+## We need a uart, Usb to COM converter. Depicted drivers  work well with macOS and Windows. 
 
 * Drivers:
   * MacOS: [SiliconLabs CP210x USB to UART Bridge Virtual COM Port (VCP) drivers (v5.2.4)](https://www.silabs.com/documents/public/software/Mac_OSX_VCP_Driver.zip)
